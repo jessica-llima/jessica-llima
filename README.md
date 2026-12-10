@@ -1,21 +1,24 @@
-# 👩‍💻 **Jéssica Lima**
+# 👩‍💻 Jéssica Lima
 
-> _“Transformando ideias em experiências digitais elegantes e inteligentes.”_
-
----
-
-## 🚀 **Desenvolvedora Full Stack em Formação**
-
-Sou apaixonada por **tecnologia, design e inovação**.  
-Atualmente, estudo **Desenvolvimento Full Stack**, com foco em **Front-End moderno, integração com APIs e automações inteligentes**.  
-
-💜 Sempre buscando unir **estilo, performance e propósito** em cada projeto que crio.
+> _"Segurança é o que torna a tecnologia confiável."_
 
 ---
 
-### 🧠 **Tech Stack Atual**
+## 🛡️ Foco atual: Cibersegurança e Cloud
 
-<div style="display: inline_block"><br>
+Estudante de **Segurança da Informação** na Universidade Anhembi Morumbi, com foco em **Cloud Security**, **IAM (Identity and Access Management)** e **GRC (Governança, Risco e Compliance)**.
+
+Tenho base em desenvolvimento web, que uso para entender como as aplicações são construídas e onde estão as falhas de segurança.
+
+---
+
+### 🧠 Tecnologias e ferramentas
+
+<div align="center">
+  <img align="center" alt="Azure" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"/>
+  <img align="center" alt="AWS" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"/>
+  <img align="center" alt="Linux" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
+  <img align="center" alt="Python" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
   <img align="center" alt="JavaScript" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
   <img align="center" alt="HTML" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
   <img align="center" alt="CSS" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
@@ -25,48 +28,64 @@ Atualmente, estudo **Desenvolvimento Full Stack**, com foco em **Front-End moder
 
 ---
 
-### 🌱 **Em evolução constante**
+### 🎓 Formação e certificações
 
-📚 Curso atual: **Dev em Dobro – Trilha Full Stack**  
-💡 Foco em: **HTML, CSS, JavaScript, Git, GitHub e lógica de programação avançada**  
-🚀 Próximos passos: **React, Node.js, Banco de Dados e IA generativa**
+- 🎓 **Segurança da Informação**, Universidade Anhembi Morumbi *(em andamento)*
+- 💻 **DevQuest**, Desenvolvimento Web Full Stack *(80h+)*
+- 🔐 **Cibersegurança do Zero à Prática**, Santander | DIO *(em andamento)*
+- ☁️ **Microsoft Azure AZ-900** *(em preparação)*
+- ☁️ **AWS Cloud** *(em andamento)*
 
 ---
 
-### 🧩 **Minhas Estatísticas**
+### 🔐 Projeto de segurança
+
+- **[malwares-e-defesa](https://github.com/jessica-llima/malwares-e-defesa)**: estudo sobre ransomware, keylogger e formas de defesa
+
+---
+
+### 💻 Projetos de desenvolvimento web
+
+- **[landing-page](https://github.com/jessica-llima/landing-page)**: página de apresentação em HTML e CSS
+- **[projeto-ecommerce](https://github.com/jessica-llima/projeto-ecommerce)**: layout de loja virtual em CSS
+- **[primeiros-passos-html](https://github.com/jessica-llima/primeiros-passos-html)**: estudos iniciais de HTML
+
+---
+
+### 🌱 Próximos passos
+
+- 🎯 Certificações AZ-900 e AWS Cloud Practitioner
+- 🔑 Projetos práticos de IAM no Azure e na AWS
+- 📋 Estudos de análise de riscos e GRC
+- 🛡️ Aprofundamento em segurança de aplicações web
+
+---
+
+### 🧩 Estatísticas
 
 <div align="center">
   <a href="https://github.com/jessica-llima">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jessica-llima&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessica-llima&layout=compact&langs_count=6&theme=radical"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jessica-llima&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessica-llima&layout=compact&langs_count=6&theme=radical"/>
+  </a>
 </div>
 
 ---
 
-### 💬 **Sobre mim**
-
-✨ Criativa, disciplinada e curiosa — acredito que **código é arte e tecnologia é expressão.**  
-💼 Busco projetos que unam **tecnologia, design e impacto real.**  
-☕ Sempre com um café ao lado e uma nova ideia na mente.
-
----
-
-### 📲 **Conecte-se comigo**
+### 📲 Contato
 
 <div>
-  <a href="https://wa.me/5514991846835" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/jéssica-lima-824a28369" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/jessica-llima" target="_blank"><img src="https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="mailto:limajessica811@gmail.com"><img src="https://img.shields.io/badge/-E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
 
 ---
 
-### ✨ **Visão**
+### ✨ Visão
 
-> _“Meu código é o reflexo da minha jornada: elegante, forte e em constante evolução.”_
+> _"Quero proteger sistemas e pessoas, com clareza técnica e responsabilidade."_
 
 ---
 
-💎 **Feito com amor, disciplina e café.**  
-📍 São Paulo | 🌍 Aberta a oportunidades nacionais e internacionais
-
+📍 Brasil | 🌍 Aberta a oportunidades nacionais e internacionais
